@@ -1,0 +1,55 @@
+{
+  "id": "goroutines",
+  "title": "الـ Goroutines",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gor-what",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الـ goroutine؟",
+      "options": [
+        "خيط تنفيذ خفيف الوزن",
+        "عملية نظام تشغيل كاملة",
+        "قناة لنقل البيانات",
+        "نوع من الأخطاء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ goroutine هو خيط تنفيذ خفيف الوزن (lightweight thread)»."
+    },
+    {
+      "id": "gor-launch",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تبدأ goroutine لدالة `f`؟",
+      "options": [
+        "بـ `go f(s)`",
+        "بـ `f(s)` وحدها",
+        "بـ `await f(s)`",
+        "بـ `defer f(s)`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاستدعاء هذه الدالة في goroutine، استخدم go f(s). هذا الـ goroutine الجديد سينفذ بالتوازي مع الـ goroutine المستدعي»."
+    },
+    {
+      "id": "gor-wait",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي شيء ينتظر البرنامج انتهاء الـ goroutines في هذا المثال، وما النهج الأكثر متانة؟",
+      "options": [
+        "بـ `time.Sleep(time.Second)`، والنهج الأكثر متانة هو `WaitGroup`",
+        "بـ `WaitGroup`، والأكثر متانة `time.Sleep`",
+        "بـ `select`، والأكثر متانة `defer`",
+        "لا ينتظر أبداً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سننتظر حتى ينتهوا (لنهج أكثر متانة، استخدم 'WaitGroup')» ثم `time.Sleep(time.Second)`."
+    }
+  ]
+}

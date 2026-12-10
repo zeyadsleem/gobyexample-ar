@@ -1,0 +1,55 @@
+{
+  "id": "stateful-goroutines",
+  "title": "الـ Goroutines ذات الحالة (Stateful Goroutines)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sg-owner",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما فكرة هذا النهج لإدارة الحالة؟",
+      "options": [
+        "أن الحالة مملوكة لـ goroutine واحد، والبقية ترسل رسائل إليه وتستقبل الردود",
+        "أن الحالة محمية بـ Mutex واحد",
+        "أن الحالة مخزنة على القرص",
+        "أن كل goroutine تنسخ الحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في هذا المثال ستكون حالتنا مملوكة لـ goroutine واحد. سيضمن هذا أن البيانات لن تتعرض للتلف أبداً بسبب الوصول المتوازي. لكي تقرأ أو تكتب في تلك الحالة، ستقوم الـ goroutines الأخرى بإرسال رسائل إلى الـ goroutine المالك واستقبال الردود المقابلة»."
+    },
+    {
+      "id": "sg-ops",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تغلف هياكل `readOp` و`writeOp`؟",
+      "options": [
+        "الطلبات وطريقة للرد من الـ goroutine المالك عبر قناة `resp`",
+        "قيم الحالة مباشرة",
+        "عدد العمليات فقط",
+        "أقفال الـ mutex"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هياكل readOp وwriteOp تغلف تلك الطلبات وطريقة للرد من الـ goroutine المالك»."
+    },
+    {
+      "id": "sg-count",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم goroutine تُبدأ لطلبات القراءة وكم للكتابة؟",
+      "options": [
+        "100 للقراءة و10 للكتابة",
+        "10 للقراءة و100 للكتابة",
+        "100 لكل منهما",
+        "50 لكل منهما"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا يبدأ 100 goroutines لإصدار طلبات قراءة للـ goroutine المالك للحالة»، و«نبدأ 10 عمليات كتابة أيضاً»."
+    }
+  ]
+}

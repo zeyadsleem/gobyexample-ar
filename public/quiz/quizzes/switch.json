@@ -1,0 +1,55 @@
+{
+  "id": "switch",
+  "title": "جمل الاختيار (Switch)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sw-type",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يقارنه `switch t := i.(type)`؟",
+      "options": [
+        "الأنواع بدلاً من القيم، لاكتشاف نوع قيمة الواجهة",
+        "القيم العددية",
+        "أيام الأسبوع",
+        "الأعلام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ switch حسب النوع (Type switch) يقارن الأنواع بدلاً من القيم. يمكنك استخدامه لاكتشاف نوع قيمة الـ interface»."
+    },
+    {
+      "id": "sw-noexpr",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما فائدة `switch` بدون تعبير؟",
+      "options": [
+        "طريقة بديلة للتعبير عن منطق if/else، وتسمح بتعبيرات `case` غير ثابتة",
+        "أنه يطبع كل الحالات",
+        "أنه يعمل على الأنواع فقط",
+        "أنه يحتاج `default` إلزامياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«switch بدون تعبير هي طريقة بديلة للتعبير عن منطق if/else. هنا نوضح أيضاً كيف يمكن أن تكون تعبيرات case غير ثابتة»."
+    },
+    {
+      "id": "sw-multi",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تجمع عدة قيم في حالة واحدة؟",
+      "options": [
+        "بالفصل بينها بفواصل كما في `case time.Saturday, time.Sunday`",
+        "بعبارة `or`",
+        "بـ `case` متكررة لا تعمل",
+        "بتعريف ثابت مشترك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك استخدام الفواصل للفصل بين تعبيرات متعددة في نفس عبارة case»."
+    }
+  ]
+}

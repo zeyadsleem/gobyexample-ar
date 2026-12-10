@@ -1,0 +1,55 @@
+{
+  "id": "variadic-functions",
+  "title": "الدوال متغيرة المعاملات (Variadic Functions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "variadic-type",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نوع `nums` داخل `func sum(nums ...int)`؟",
+      "options": [
+        "يكافئ الشريحة `[]int`",
+        "مصفوفة ثابتة الطول",
+        "عدد صحيح واحد",
+        "قناة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«داخل الدالة، نوع nums يكافئ الشريحة []int. يمكننا استدعاء len(nums)، والتكرار عبرها باستخدام range»."
+    },
+    {
+      "id": "variadic-slice",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تمرر شريحة موجودة إلى دالة متغيرة المعاملات؟",
+      "options": [
+        "بإضافة `...` بعد اسم الشريحة مثل `sum(nums...)`",
+        "بتمرير الشريحة كمعامل واحد بلا تعديل",
+        "بـ `&nums`",
+        "لا يمكن ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كان لديك بالفعل عدة معاملات في شريحة، قم بتمريرها للدالة متغيرة المعاملات باستخدام slice... هكذا»."
+    },
+    {
+      "id": "variadic-example",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما مثال دالة متغيرة المعاملات شائع الاستخدام؟",
+      "options": [
+        "`fmt.Println`",
+        "`os.Exit`",
+        "`time.Now`",
+        "`strings.ToUpper`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«على سبيل المثال، fmt.Println هي دالة متغيرة المعاملات شائعة الاستخدام»."
+    }
+  ]
+}

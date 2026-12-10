@@ -1,0 +1,39 @@
+{
+  "id": "environment-variables",
+  "title": "متغيرات البيئة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "env-get",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد `os.Getenv` لمفتاح غير موجود في البيئة؟",
+      "options": [
+        "نصاً فارغاً",
+        "`nil`",
+        "خطأً",
+        "القيمة الافتراضية `0`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«للحصول على قيمة مفتاح، استخدم os.Getenv. سيعيد نصاً فارغاً إذا لم يكن المفتاح موجوداً في البيئة»."
+    },
+    {
+      "id": "env-environ",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي صيغة تعيد `os.Environ` أزواج المفتاح/القيمة؟",
+      "options": [
+        "شريحة نصوص بصيغة `KEY=VALUE`",
+        "خريطة `map[string]string`",
+        "نصاً واحداً مفصولاً بفواصل",
+        "شريحة أعداد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم os.Environ لسرد جميع أزواج المفتاح/القيمة في البيئة. تعيد شريحة من النصوص بالصيغة KEY=VALUE»."
+    }
+  ]
+}

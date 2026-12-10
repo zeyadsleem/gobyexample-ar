@@ -1,0 +1,55 @@
+{
+  "id": "reading-files",
+  "title": "قراءة الملفات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rf-readall",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما أبسط طريقة لقراءة ملف بالكامل في الذاكرة؟",
+      "options": [
+        "`os.ReadFile`",
+        "`os.Open` و`Read`",
+        "`bufio.NewReader`",
+        "`f.Seek`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أبسط طريقة لقراءة ملف بالكامل في الذاكرة» ثم `dat, err := os.ReadFile(\"/tmp/dat\")`."
+    },
+    {
+      "id": "rf-rewind",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "هل توجد دالة \"ترجيع\" (rewind) مدمجة؟",
+      "options": [
+        "لا، لكن `Seek(0, io.SeekStart)` تقوم بذلك",
+        "نعم، `f.Rewind()`",
+        "نعم، `f.Reset()`",
+        "نعم، عبر `bufio`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يوجد دالة \"ترجيع\" (rewind) مدمجة، ولكن Seek(0, io.SeekStart) تقوم بذلك»."
+    },
+    {
+      "id": "rf-bufio",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا نستخدم `bufio.NewReader`؟",
+      "options": [
+        "لأنه قارئ مؤقت مفيد للكفاءة عند القراءات الصغيرة المتعددة",
+        "لأنه يقرأ الملف بالكامل مرة واحدة",
+        "لأنه يغلق الملف تلقائياً",
+        "لأنه يحوّل الملف إلى JSON"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حزمة bufio توفر قارئاً مؤقتاً (buffered reader)، وهو مفيد للكفاءة عند القراءات الصغيرة المتعددة»."
+    }
+  ]
+}

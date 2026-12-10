@@ -1,0 +1,55 @@
+{
+  "id": "spawning-processes",
+  "title": "بدء العمليات (Spawning Processes)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sp-output",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تفعل `Output` على كائن `exec.Command`؟",
+      "options": [
+        "تشغّل الأمر وتنتظر حتى ينتهي وتجمع مخرجاته",
+        "تبدأ الأمر دون انتظار",
+        "تقرأ من stdin",
+        "تغلق العملية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Output هي دالة مساعدة أخرى تتعامل مع تشغيل الأمر، والانتظار حتى ينتهي، وجمع مخرجاته»."
+    },
+    {
+      "id": "sp-args",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تمرر أمراً كاملاً كنص واحد؟",
+      "options": [
+        "باستخدام `bash -c` مثل `exec.Command(\"bash\", \"-c\", \"ls -a -l -h\")`",
+        "بتمرير النص كمعامل واحد للأمر مباشرة",
+        "بـ `StdinPipe`",
+        "بـ `Output` وحدها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاحظ أننا عند تشغيل الأوامر نحتاج إلى تقديم الأمر والمعاملات بشكل منفصل. إذا كنت تريد تشغيل أمر كامل كنص، يمكنك استخدام خيار -c في bash»."
+    },
+    {
+      "id": "sp-pipes",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تضخ بيانات إلى العملية وتجمع نتيجتها؟",
+      "options": [
+        "بـ `StdinPipe` و`StdoutPipe` ثم `Start` و`Write` و`ReadAll` و`Wait`",
+        "بـ `Output` وحدها",
+        "بـ `CombinedOutput` فقط",
+        "لا يمكن ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هنا نستخرج صراحة أنابيب المدخلات والمخرجات» ثم `grepCmd.StdinPipe()` و`StdoutPipe()` ثم `Start` و`Write` و`io.ReadAll` و`Wait`."
+    }
+  ]
+}

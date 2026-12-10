@@ -1,0 +1,55 @@
+{
+  "id": "channel-synchronization",
+  "title": "تزامن القنوات (Channel Synchronization)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sync-block",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف ينتظر البرنامج الرئيسي انتهاء العامل؟",
+      "options": [
+        "باستقبال معيق `<-done` من القناة",
+        "بـ `time.Sleep`",
+        "بـ `WaitGroup` في هذا المثال",
+        "بإغلاق القناة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الإعاقة حتى نستلم إخطاراً من العامل عبر القناة» ثم `<-done`."
+    },
+    {
+      "id": "sync-remove",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يحدث إذا أزلنا سطر `<-done`؟",
+      "options": [
+        "قد ينتهي البرنامج قبل أن ينهي العامل عمله، أو حتى قبل أن يبدأ",
+        "يظل البرنامج ينتظر كما هو",
+        "يفشل التصريف",
+        "يُغلق الاتصال بالشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا قمت بإزالة سطر <- done من هذا البرنامج، فقد ينتهي البرنامج قبل أن ينهي العامل عمله، أو في بعض الحالات حتى قبل أن يبدأ»."
+    },
+    {
+      "id": "sync-many",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما البديل الأفضل عند انتظار عدة goroutines؟",
+      "options": [
+        "`WaitGroup`",
+        "قناة واحدة فقط لكل goroutine",
+        "`time.Sleep` بمدة طويلة",
+        "`select` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند انتظار عدة goroutines للانتهاء، قد تفضل استخدام WaitGroup»."
+    }
+  ]
+}

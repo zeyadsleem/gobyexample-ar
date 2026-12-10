@@ -1,0 +1,55 @@
+{
+  "id": "waitgroups",
+  "title": "مجموعات الانتظار (WaitGroups)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wg-add",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يُحدَّث عداد `WaitGroup` قبل بدء كل goroutine؟",
+      "options": [
+        "بـ `wg.Add(1)`",
+        "بـ `wg.Wait()`",
+        "بـ `wg.Done()`",
+        "بإعادة تعيين المتغير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ابدأ عدة goroutines باستخدام wg.Add لتحديث العداد»."
+    },
+    {
+      "id": "wg-done",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا غُلِّف استدعاء العامل في دالة مجهولة؟",
+      "options": [
+        "لضمان استدعاء `Done` عبر `defer wg.Done()`",
+        "لتمرير المعرف `i` فقط",
+        "لتسريع التنفيذ",
+        "لتجنب الـ channels"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تغليف استدعاء العامل في دالة مجهولة لضمان استدعاء 'Done'» ثم `defer wg.Done()`."
+    },
+    {
+      "id": "wg-pointer",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يلزم عند تمرير `WaitGroup` إلى الدوال؟",
+      "options": [
+        "تمريره عن طريق المؤشر",
+        "نسخه بالقيمة",
+        "تحويله إلى نص",
+        "لا يمكن تمريره"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ملاحظة: إذا تم تمرير WaitGroup صراحة إلى الدوال، فيجب أن يتم ذلك عن طريق المؤشر (pointer)»."
+    }
+  ]
+}

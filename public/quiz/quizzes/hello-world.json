@@ -1,0 +1,39 @@
+{
+  "id": "hello-world",
+  "title": "مرحبًا بالعالم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hw-run",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي أمر تشغّل ملف `hello-world.go` مباشرة؟",
+      "options": [
+        "`go run hello-world.go`",
+        "`go build hello-world.go`",
+        "`go start hello-world.go`",
+        "`go exec hello-world.go`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لتشغيل البرنامج، ضع الكود في ملف hello-world.go واستخدم go run»."
+    },
+    {
+      "id": "hw-build",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا ينتج `go build hello-world.go`؟",
+      "options": [
+        "ملفاً ثنائياً قابلاً للتنفيذ بجانب الملف المصدري",
+        "ملف JSON",
+        "حزمة `.zip`",
+        "لا شيء، هو يتحقق فقط من الصيغة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أحياناً سنرغب في بناء برامجنا لتصبح ملفات ثنائية (binaries). يمكننا فعل ذلك باستخدام go build»، ثم يظهر الملف الثنائي `hello-world` بجانب الملف المصدري."
+    }
+  ]
+}

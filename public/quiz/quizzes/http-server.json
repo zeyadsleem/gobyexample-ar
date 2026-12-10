@@ -1,0 +1,55 @@
+{
+  "id": "http-server",
+  "title": "خادم HTTP",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hs-handler",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما المعالج (handler) في خوادم `net/http`؟",
+      "options": [
+        "كائن يطبق واجهة `http.Handler`، والطريقة الشائعة لكتابته هي `http.HandlerFunc` مع التوقيع المناسب",
+        "دالة `main`",
+        "ملف إعداد",
+        "نوع من الترويسات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مفهوم مركزي في خوادم net/http هو \"المعالجات\" (handlers). المعالج هو كائن يطبق واجهة http.Handler. الطريقة الشائعة لكتابة معالج هي استخدام الدالة http.HandlerFunc مع توقيع الدالة المناسب»."
+    },
+    {
+      "id": "hs-args",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما معاملا دالة المعالج؟",
+      "options": [
+        "`http.ResponseWriter` و`http.Request`",
+        "`string` و`error`",
+        "`context.Context` فقط",
+        "`*http.Client` و`url.URL`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الدوال التي تعمل كمعالجات تأخذ http.ResponseWriter و http.Request كمعاملات. يستخدم كاتب الرد لإرسال بيانات رد الـ HTTP»."
+    },
+    {
+      "id": "hs-nil",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعني تمرير `nil` إلى `ListenAndServe`؟",
+      "options": [
+        "استخدام الموجه الافتراضي في حزمة `net/http`",
+        "إيقاف الخادم",
+        "الاستماع على كل الواجهات دون معالج",
+        "استخدام المنفذ الافتراضي 80"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نستدعي ListenAndServe مع المنفذ والمعالج (nil هنا يعني استخدام الموجه الافتراضي)»."
+    }
+  ]
+}

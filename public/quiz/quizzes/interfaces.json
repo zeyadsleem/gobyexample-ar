@@ -1,0 +1,55 @@
+{
+  "id": "interfaces",
+  "title": "الواجهات (Interfaces)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "iface-def",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الواجهة (interface) في Go؟",
+      "options": [
+        "مجموعة مسمّاة من تواقيع الدوال",
+        "هيكل بيانات يخزن الحقول",
+        "نوع من المؤشرات",
+        "ملف تكوين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الواجهات (Interfaces) هي مجموعات مسمى من تواقيع الدوال (method signatures)»."
+    },
+    {
+      "id": "iface-implement",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يلزم لتطبيق واجهة في Go؟",
+      "options": [
+        "تطبيق جميع الدوال الموجودة في تلك الواجهة",
+        "التصريح صراحة بأن النوع يطبقها",
+        "تضمين الواجهة في الهيكل",
+        "استخدام `implements`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لتطبيق واجهة في Go، نحتاج فقط لتطبيق جميع الدوال الموجودة في تلك الواجهة»."
+    },
+    {
+      "id": "iface-assert",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نعرف النوع الفعلي لقيمة واجهة وقت التشغيل؟",
+      "options": [
+        "بإثبات النوع (type assertion) مثل `g.(circle)` أو بـ `switch` النوع",
+        "بـ `fmt.Println` فقط",
+        "بمقارنة النوع بـ `nil`",
+        "لا يمكن معرفته"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أحياناً يكون من المفيد معرفة النوع الفعلي لقيمة الواجهة في وقت التشغيل. أحد الخيارات هو استخدام 'إثبات النوع' (type assertion)... خيار آخر هو استخدام switch النوع»."
+    }
+  ]
+}

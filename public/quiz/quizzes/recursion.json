@@ -1,0 +1,55 @@
+{
+  "id": "recursion",
+  "title": "التكرار (Recursion)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rec-base",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الحالة الأساسية (base case) في `fact`؟",
+      "options": [
+        "`fact(0)` التي تعيد 1",
+        "`fact(1)` التي تعيد 1",
+        "`fact(7)`",
+        "لا توجد حالة أساسية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه دالة fact تستدعي نفسها حتى تصل إلى الحالة الأساسية (base case) وهي fact(0)»."
+    },
+    {
+      "id": "rec-anon",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يلزم لتكون الدالة المجهولة تكرارية؟",
+      "options": [
+        "التصريح صراحة عن متغير بـ `var` لتخزين الدالة قبل تعريفها",
+        "استخدام `defer`",
+        "استخدام مؤشر",
+        "لا يمكن ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن للدوال المجهولة أيضاً أن تكون تكرارية، ولكن هذا يتطلب التصريح صراحة عن متغير باستخدام var لتخزين الدالة قبل تعريفها»."
+    },
+    {
+      "id": "rec-out",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما ناتج `fact(7)`؟",
+      "options": [
+        "5040",
+        "720",
+        "13",
+        "7"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخرج المثال يظهر `5040`، وهو مضروب 7."
+    }
+  ]
+}

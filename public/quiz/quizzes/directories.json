@@ -1,0 +1,55 @@
+{
+  "id": "directories",
+  "title": "المجلدات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dir-mkdirall",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الفرق بين `os.Mkdir` و`os.MkdirAll` في المثال؟",
+      "options": [
+        "`Mkdir` ينشئ مجلداً واحداً، و`MkdirAll` ينشئ تسلسلاً من المجلدات المتداخلة",
+        "`MkdirAll` يحذف المجلدات",
+        "لا فرق بينهما",
+        "`Mkdir` يعمل على Windows فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنشاء مجلد جديد في المسار الحالي» بـ os.Mkdir، ثم «يمكننا إنشاء تسلسل من المجلدات المتداخلة» بـ os.MkdirAll(\"subdir/parent/child\", 0755)."
+    },
+    {
+      "id": "dir-readdir",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد `os.ReadDir`؟",
+      "options": [
+        "شريحة من كائنات `os.DirEntry`",
+        "قائمة نصوص بأسماء الملفات فقط",
+        "عدد الملفات",
+        "شجرة JSON"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ReadDir تسرد محتويات مجلد ما، وتعيد شريحة من كائنات os.DirEntry»."
+    },
+    {
+      "id": "dir-walk",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تفعل `filepath.Walk`؟",
+      "options": [
+        "تزور المجلد وجميع مجلداته الفرعية بشكل تكراري، وتستدعي دالة لكل عنصر",
+        "تحذف المجلد وكل ما فيه",
+        "تنشئ المجلد إن لم يكن موجوداً",
+        "تغيّر مجلد العمل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا أيضاً \"زيارة\" (walk) المجلد وجميع مجلداته الفرعية بشكل تكراري» و«يتم استدعاء هذه الدالة لكل ملف أو مجلد يتم العثور عليه أثناء Walk»."
+    }
+  ]
+}

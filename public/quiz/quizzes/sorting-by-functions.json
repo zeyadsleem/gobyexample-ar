@@ -1,0 +1,55 @@
+{
+  "id": "sorting-by-functions",
+  "title": "الفرز باستخدام الدوال (Sorting by Functions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sbf-sortfunc",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نفرز حسب معيار مخصص؟",
+      "options": [
+        "بـ `slices.SortFunc` مع دالة مقارنة مثل `cmp.Compare(len(a), len(b))`",
+        "بـ `slices.Sort` وحدها",
+        "بـ `sort.Strings` فقط",
+        "بكتابة خوارزمية فرز يدوية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نطبق دالة مقارنة لأطوال النصوص. دالة cmp.Compare مفيدة لهذا الغرض... يمكننا استدعاء slices.SortFunc مع دالة المقارنة المخصصة هذه لفرز fruits حسب طول الاسم»."
+    },
+    {
+      "id": "sbf-out",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما ترتيب `fruits` بعد الفرز حسب الطول؟",
+      "options": [
+        "`[kiwi peach banana]`",
+        "`[banana peach kiwi]`",
+        "`[peach banana kiwi]`",
+        "`[kiwi banana peach]`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخرج المثال يظهر `[kiwi peach banana]`، أي من الأقصر إلى الأطول."
+    },
+    {
+      "id": "sbf-pointer",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الملاحظة عن الهياكل الكبيرة في دالة الفرز؟",
+      "options": [
+        "قد تفضل أن تحتوي الشريحة على `*Person` وتعدّل دالة الفرز وفقاً لذلك",
+        "يجب دائماً استخدام المؤشرات",
+        "لا يمكن فرز الهياكل",
+        "يجب تحويل الهياكل إلى نصوص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ملاحظة: إذا كان هيكل Person كبيراً، فقد تفضل أن تحتوي الشريحة على *Person وتعدل دالة الفرز وفقاً لذلك»."
+    }
+  ]
+}

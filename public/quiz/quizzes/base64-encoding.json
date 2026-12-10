@@ -1,0 +1,39 @@
+{
+  "id": "base64-encoding",
+  "title": "ترميز Base64",
+  "version": 1,
+  "questions": [
+    {
+      "id": "b64-std",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يميّز `base64.URLEncoding` عن `StdEncoding`؟",
+      "options": [
+        "أنه ترميز متوافق مع روابط الـ URL",
+        "أنه أسرع",
+        "أنه يعمل على النصوص العربية فقط",
+        "أنه لا يحتاج إلى فك ترميز"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إليك مثال للترميز المتوافق مع روابط الـ URL» باستخدام base64.URLEncoding، مقابل الترميز القياسي base64.StdEncoding."
+    },
+    {
+      "id": "b64-err",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا يجب التحقق من خطأ `DecodeString`؟",
+      "options": [
+        "لأن فك الترميز قد يعيد خطأ",
+        "لأن الدالة لا تعيد خطأً أصلاً",
+        "لأن الخطأ يعني نجاح الترميز",
+        "لأن الخطأ يحدث فقط مع النصوص العربية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فك الترميز قد يعيد خطأ، لذا يجب التحقق منه»، ولذلك يظهر `sDec, _ := base64.StdEncoding.DecodeString(sEnc)` مع تجاهل الخطأ في المثال فقط."
+    }
+  ]
+}

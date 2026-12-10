@@ -1,0 +1,39 @@
+{
+  "id": "functions",
+  "title": "الدوال (Functions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fn-return",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تتطلب Go في الدوال التي تعيد قيمة؟",
+      "options": [
+        "إرجاعاً صريحاً للقيم، فلن تُرجع تلقائياً قيمة آخر تعبير",
+        "إرجاعاً ضمنياً لقيمة آخر تعبير",
+        "كلمة `return` في آخر سطر فقط",
+        "تصريح نوع الإرجاع في التعليقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتطلب Go إرجاعاً صريحاً للقيم (explicit returns)، أي أنها لن تقوم تلقائياً بإرجاع قيمة آخر تعبير»."
+    },
+    {
+      "id": "fn-shorthand",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الصيغة الصحيحة لدالة تأخذ ثلاثة أعداد صحيحة؟",
+      "options": [
+        "`func plusPlus(a, b, c int) int`",
+        "`func plusPlus(a int, b int, c) int`",
+        "`func plusPlus(a, b, c) int`",
+        "`func plusPlus(int a, int b, int c) int`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عندما يكون لديك عدة معاملات متتالية من نفس النوع، يمكنك حذف اسم النوع للمعاملات المتشابهة حتى المعامل الأخير الذي يصرح عن النوع»."
+    }
+  ]
+}

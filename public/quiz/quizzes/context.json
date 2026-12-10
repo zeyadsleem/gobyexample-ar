@@ -1,0 +1,55 @@
+{
+  "id": "context",
+  "title": "السياق (Context)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ctx-carries",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يحمل `Context`؟",
+      "options": [
+        "المواعيد النهائية وإشارات الإلغاء وبيانات أخرى عبر حدود الواجهات البرمجية والـ goroutines",
+        "بيانات الطلب من قاعدة البيانات فقط",
+        "إعدادات الشبكة فقط",
+        "قائمة الأعلام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحمل Context المواعيد النهائية (deadlines) وإشارات الإلغاء وبيانات أخرى عبر حدود الواجهات البرمجية (API) والـ goroutines»."
+    },
+    {
+      "id": "ctx-done",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يعرف المعالج أن الطلب أُلغي؟",
+      "options": [
+        "بمراقبة قناة `ctx.Done()` داخل `select`",
+        "بقراءة `ctx.Err()` في حلقة",
+        "بـ `time.After` وحدها",
+        "بإغلاق الخادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أثناء العمل، نراقب قناة Done() في السياق لمعرفة ما إذا كان يجب علينا إلغاء العمل والعودة فوراً» باستخدام select."
+    },
+    {
+      "id": "ctx-err",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد `ctx.Err()`؟",
+      "options": [
+        "خطأ يوضح سبب إغلاق قناة `Done()`",
+        "القيمة الصفرية دائماً",
+        "اسم المعالج",
+        "مهلة الطلب بالثواني"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«دالة Err() في السياق تعيد خطأ يوضح سبب إغلاق قناة Done()»."
+    }
+  ]
+}

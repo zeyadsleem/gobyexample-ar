@@ -1,0 +1,55 @@
+{
+  "id": "for",
+  "title": "الحلقات التكرارية (For)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "for-only",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم أداة تكرار تمتلكها Go كما يذكر المثال؟",
+      "options": [
+        "واحدة فقط هي `for`",
+        "اثنتان: `for` و`while`",
+        "ثلاث: `for` و`while` و`do-while`",
+        "لا توجد حلقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«for هي أداة التكرار الوحيدة في لغة Go»."
+    },
+    {
+      "id": "for-range-int",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يطبع `for i := range 3`؟",
+      "options": [
+        "`range 0` و`range 1` و`range 2`",
+        "`0` و`1` و`2` فقط",
+        "`range 1` و`range 2` و`range 3`",
+        "لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«طريقة أخرى لإنجاز التكرار الأساسي \"افعل هذا N مرات\" هي باستخدام range مع رقم صحيح»، ومخرج المثال يظهر `range 0` و`range 1` و`range 2`."
+    },
+    {
+      "id": "for-break",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تخرج من حلقة `for` بلا شرط؟",
+      "options": [
+        "بـ `break` أو `return` من الدالة",
+        "بـ `continue`",
+        "بـ `os.Exit` فقط",
+        "لا يمكن الخروج منها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حلقة for بدون شرط ستستمر في التكرار بشكل لا نهائي حتى تستخدم break للخروج أو return من الدالة»."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "command-line-subcommands",
+  "title": "الأوامر الفرعية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sub-newflagset",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نعلن عن أمر فرعي جديد وأعلامه؟",
+      "options": [
+        "بـ `flag.NewFlagSet` ثم تعريف أعلام ذلك الأمر الفرعي عليه",
+        "بـ `flag.String` فقط",
+        "بـ `os.Args` مباشرة",
+        "بـ `flag.Parse` وحدها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نعلن عن أمر فرعي باستخدام NewFlagSet ونستمر في تعريف الأعلام الخاصة بهذا الأمر الفرعي»."
+    },
+    {
+      "id": "sub-first",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أين يتوقع البرنامج أن يجد الأمر الفرعي؟",
+      "options": [
+        "في المعامل الأول `os.Args[1]`",
+        "في المعامل الأخير",
+        "في متغير بيئة",
+        "في علم `-cmd`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتوقع البرنامج أن يكون الأمر الفرعي هو المعامل الأول» ثم `switch os.Args[1]`."
+    }
+  ]
+}

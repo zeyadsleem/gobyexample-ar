@@ -1,0 +1,39 @@
+{
+  "id": "epoch",
+  "title": "حقبة يونكس",
+  "version": 1,
+  "questions": [
+    {
+      "id": "epoch-milli",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي دالة تعطي المللي ثانية منذ حقبة يونكس؟",
+      "options": [
+        "`now.UnixMilli()`",
+        "`now.Unix()`",
+        "`now.UnixNano()`",
+        "`time.Now().String()`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم time.Now مع Unix أو UnixMilli أو UnixNano للحصول على الوقت المنقضي منذ حقبة يونكس بالثواني أو الملي ثانية أو النانو ثانية، على التوالي»."
+    },
+    {
+      "id": "epoch-back",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نحوّل عدداً صحيحاً من الثواني منذ الحقبة إلى قيمة `time`؟",
+      "options": [
+        "بـ `time.Unix(sec, 0)`",
+        "بـ `time.Now()`",
+        "بـ `time.Parse`",
+        "بـ `time.Since`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك أيضاً تحويل الأرقام الصحيحة للثواني أو النانو ثانية منذ الحقبة إلى الـ time المقابل» ثم `time.Unix(now.Unix(), 0)`."
+    }
+  ]
+}

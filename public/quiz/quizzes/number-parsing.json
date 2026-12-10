@@ -1,0 +1,55 @@
+{
+  "id": "number-parsing",
+  "title": "تحليل الأرقام",
+  "version": 1,
+  "questions": [
+    {
+      "id": "np-parseint",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "في `strconv.ParseInt(\"123\", 0, 64)` ماذا يعني الوسيط `0`؟",
+      "options": [
+        "استنتاج الأساس من النص",
+        "أن النتيجة صفر عند الفشل",
+        "عدد البتات",
+        "أن الرقم عشري دائماً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بالنسبة لـ ParseInt الرقم 0 يعني استنتاج الأساس من النص. الرقم 64 يحدد أن النتيجة يجب أن تتناسب مع 64 بت»."
+    },
+    {
+      "id": "np-hex",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما ناتج `strconv.ParseInt(\"0x1c8\", 0, 64)`؟",
+      "options": [
+        "456",
+        "1c8",
+        "0",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ParseInt سيتعرف على الأرقام المكتوبة بصيغة سداسية عشرية (hex)»، ومخرج المثال يظهر `456`."
+    },
+    {
+      "id": "np-invalid",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد دوال التحليل عند مدخلات غير صالحة مثل `\"wat\"`؟",
+      "options": [
+        "خطأً مثل `strconv.Atoi: parsing \"wat\": invalid syntax`",
+        "صفراً بلا خطأ",
+        "القيمة السابقة",
+        "`panic`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«دوال التحليل تعيد خطأ عند وجود مدخلات غير صالحة»، ومخرج المثال يظهر ذلك الخطأ."
+    }
+  ]
+}

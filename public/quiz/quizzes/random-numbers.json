@@ -1,0 +1,55 @@
+{
+  "id": "random-numbers",
+  "title": "الأرقام العشوائية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rand-pkg",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي حزمة تقدم مولدات الأرقام العشوائية الزائفة في هذا المثال؟",
+      "options": [
+        "`math/rand/v2`",
+        "`crypto/rand`",
+        "`math`",
+        "`rand` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تقدم حزمة math/rand/v2 في Go مولدات أرقام عشوائية زائفة (pseudo-random)»."
+    },
+    {
+      "id": "rand-intn",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نطاق `rand.IntN(100)`؟",
+      "options": [
+        "`0 <= n < 100`",
+        "`0 <= n <= 100`",
+        "`1 <= n <= 100`",
+        "أي عدد صحيح 64 بت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«rand.IntN يعيد عدداً صحيحاً عشوائياً n حيث 0 <= n < 100»."
+    },
+    {
+      "id": "rand-seed",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تحصل على تسلسل قابل للتنبؤ؟",
+      "options": [
+        "باستخدام `rand.NewPCG` ببذرة محددة ثم `rand.New`، فالبذرة نفسها تنتج نفس الأرقام",
+        "باستخدام `rand.IntN` وحدها",
+        "بتعيين `time.Now` كبذرة",
+        "لا يمكن التنبؤ بالتسلسل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت تريد مولداً للأرقام العشوائية مع \"بذرة\" (seed) محددة لإنتاج تسلسل يمكن التنبؤ به، استخدم rand.NewPCG»، و«استخدام نفس البذرة سينتج نفس الأرقام»."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "non-blocking-channel-operations",
+  "title": "عمليات القنوات غير المعيقة (Non-Blocking Channel Operations)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nb-default",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُنفَّذ عمليات قناة غير معيقة؟",
+      "options": [
+        "باستخدام `select` مع حالة `default`",
+        "باستخدام قنوات مؤقتة فقط",
+        "باستخدام `WaitGroup`",
+        "باستخدام `close`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عمليات الإرسال والاستقبال الأساسية على القنوات تكون معيقة (blocking). ومع ذلك، يمكننا استخدام select مع حالة default لتنفيذ عمليات إرسال واستقبال غير معيقة»."
+    },
+    {
+      "id": "nb-send",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا اختيرت حالة `default` عند محاولة إرسال `msg` إلى `messages`؟",
+      "options": [
+        "لأن القناة ليس لها مخزن مؤقت ولا يوجد مستلم",
+        "لأن القناة مغلقة",
+        "لأن الرسالة فارغة",
+        "لأن `signals` ممتلئة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هنا لا يمكن إرسال msg إلى قناة messages لأن القناة ليس لها مخزن مؤقت ولا يوجد مستلم. لذلك يتم اختيار حالة default»."
+    }
+  ]
+}
