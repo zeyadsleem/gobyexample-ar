@@ -1,0 +1,39 @@
+{
+  "id": "arrays",
+  "title": "المصفوفات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "array-len",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بعد `var a [5]int`، ما قيمة `len(a)`؟",
+      "options": [
+        "0",
+        "4",
+        "5",
+        "`undefined`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الطول جزء من نوع المصفوفة، و`var a [5]int` تعرّف مصفوفة تتسع لخمسة أعداد صحيحة بالضبط."
+    },
+    {
+      "id": "array-zero",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما القيمة الافتراضية لعناصر `var a [5]int`؟",
+      "options": [
+        "`nil`",
+        "0",
+        "فراغ",
+        "قيمة عشوائية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المصفوفة تُهيّأ بقيمها الصفرية، أي 0 للأعداد الصحيحة."
+    }
+  ]
+}

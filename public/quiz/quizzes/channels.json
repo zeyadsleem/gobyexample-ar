@@ -1,0 +1,39 @@
+{
+  "id": "channels",
+  "title": "القنوات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "chan-make",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُنشأ قناة جديدة في المثال؟",
+      "options": [
+        "`new(chan int)`",
+        "`make(chan int)`",
+        "`chan int{}`",
+        "`var c chan int`"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المقال: أنشئ قناة جديدة باستخدام `make(chan val-type)`، والقنوات محددة بنوع القيم التي تنقلها."
+    },
+    {
+      "id": "chan-purpose",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي تربطه القنوات في Go؟",
+      "options": [
+        "الملفات",
+        "الـgoroutines المتوازية",
+        "الحزم",
+        "الواجهات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "القنوات أنابيب تربط الـgoroutines المتوازية: ترسل قيمة من goroutine وتستقبلها في آخر."
+    }
+  ]
+}
