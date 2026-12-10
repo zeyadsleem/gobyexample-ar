@@ -1,0 +1,39 @@
+{
+  "id": "values",
+  "title": "القيم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "val-concat",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تدمج نصين في Go؟",
+      "options": [
+        "بعامل `+` كما في `\"go\" + \"lang\"`",
+        "بعامل `&`",
+        "بـ `append`",
+        "بـ `concat`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«النصوص، والتي يمكن دمجها معاً باستخدام عامل الـ +»، ومخرج المثال يظهر `golang`."
+    },
+    {
+      "id": "val-div",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما ناتج `7.0/3.0` في Go؟",
+      "options": [
+        "`2.3333333333333335`",
+        "`2`",
+        "`2.33`",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخرج المثال يظهر `7.0/3.0 = 2.3333333333333335`، لأن القسمة على أعداد عشرية تعطي نتيجة عشرية."
+    }
+  ]
+}

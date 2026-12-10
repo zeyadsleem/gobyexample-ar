@@ -1,0 +1,55 @@
+{
+  "id": "json",
+  "title": "بيانات JSON",
+  "version": 1,
+  "questions": [
+    {
+      "id": "json-exported",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي حقول الهيكل تُشفَّر إلى JSON؟",
+      "options": [
+        "الحقول المصدرة (exported) فقط، أي التي تبدأ بأحرف كبيرة",
+        "كل الحقول",
+        "الحقول غير المصدرة فقط",
+        "حقول النصوص فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سيتم تشفير/فك تشفير الحقول المصدرة (exported) فقط في JSON. يجب أن تبدأ الحقول بأحرف كبيرة لتكون مصدرة»."
+    },
+    {
+      "id": "json-tag",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نخصص أسماء مفاتيح JSON؟",
+      "options": [
+        "بوسوم (tags) في تصريحات حقول الهيكل مثل `json:\"page\"`",
+        "بإعادة تسمية الحقول",
+        "بتعريف `MarshalJSON` فقط",
+        "لا يمكن تخصيصها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك استخدام \"الوسوم\" (tags) في تصريحات حقول الهيكل لتخصيص أسماء مفاتيح JSON المشفرة»."
+    },
+    {
+      "id": "json-unmarshal",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نوع المتغير المناسب لفك تشفير JSON عام إلى قيم Go؟",
+      "options": [
+        "`map[string]interface{}`",
+        "`[]string`",
+        "`int`",
+        "`error`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نحتاج لتقديم متغير حيث يمكن لحزمة JSON وضع البيانات المفكوكة. هذا الـ map[string]interface{} سيحمل خريطة من النصوص إلى أنواع بيانات عشوائية»."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "custom-errors",
+  "title": "الأخطاء المخصصة (Custom Errors)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "err-interface",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يجعل النوع `argError` يطبق واجهة `error`؟",
+      "options": [
+        "بإضافة دالة `Error()` عليه",
+        "بوراثته من `errors.New`",
+        "بتضمينه في `fmt.Errorf`",
+        "بتعريفه كـ `struct` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إضافة دالة Error تجعل argError يطبق واجهة error»."
+    },
+    {
+      "id": "err-as",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما وظيفة `errors.As`؟",
+      "options": [
+        "أنها نسخة أكثر تقدماً من `errors.Is` تتحقق من مطابقة نوع خطأ محدد وتحوّله إلى قيمة من ذلك النوع",
+        "أنها تنشئ خطأً جديداً",
+        "أنها تطبع الخطأ",
+        "أنها تتجاهل الخطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«errors.As هي نسخة أكثر تقدماً من errors.Is. تتحقق مما إذا كان خطأ معين يطابق نوع خطأ محدد وتقوم بتحويله إلى قيمة من ذلك النوع، مع إرجاع true»."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "command-line-arguments",
+  "title": "معاملات سطر الأوامر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "args-zero",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يحتوي العنصر الأول `os.Args[0]`؟",
+      "options": [
+        "مسار البرنامج نفسه",
+        "أول معامل يمرره المستخدم",
+        "اسم المستخدم",
+        "عدد المعاملات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاحظ أن العنصر الأول في هذه الشريحة هو مسار البرنامج نفسه، و os.Args[1:] تحمل المعاملات الفعلية للبرنامج»."
+    },
+    {
+      "id": "args-index",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "في تشغيل `./command-line-arguments a b c d`، ما الذي يطبعه `os.Args[3]`؟",
+      "options": [
+        "`c`",
+        "`b`",
+        "`d`",
+        "`a`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك الحصول على المعاملات الفردية باستخدام الفهرسة العادية» ثم `arg := os.Args[3]`، ومخرج المثال يظهر `c`."
+    }
+  ]
+}

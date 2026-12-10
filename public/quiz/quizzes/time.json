@@ -1,0 +1,55 @@
+{
+  "id": "time",
+  "title": "الوقت",
+  "version": 1,
+  "questions": [
+    {
+      "id": "time-date",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تحتاج لبناء قيمة `time` بـ `time.Date`؟",
+      "options": [
+        "السنة والشهر واليوم والساعة والدقيقة والثانية والنانو ثانية والمنطقة الزمنية",
+        "الثواني منذ الحقبة فقط",
+        "نصاً بصيغة RFC3339",
+        "طابعاً زمنياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك بناء هيكل time بتقديم السنة، الشهر، اليوم، إلخ. الأوقات مرتبطة دائماً بـ Location أي المنطقة الزمنية»."
+    },
+    {
+      "id": "time-sub",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد `Sub`؟",
+      "options": [
+        "`Duration` تمثل الفترة بين وقتين",
+        "فرقاً بالسنوات",
+        "نصاً",
+        "خطأً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«دالة Sub تعيد Duration (مدة زمنية) تمثل الفترة بين وقتين»."
+    },
+    {
+      "id": "time-add",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تتحرك للخلف بمقدار مدة؟",
+      "options": [
+        "بـ `then.Add(-diff)`",
+        "بـ `then.Sub(diff)` فقط",
+        "بـ `then.Add(diff)`",
+        "بـ `then.Before(diff)`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك استخدام Add لتقديم وقت بمقدار مدة معينة، أو مع - للتحرك للخلف بمقدار مدة» ثم `then.Add(-diff)`."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "writing-files",
+  "title": "كتابة الملفات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wf-writefile",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تكتب سلسلة بايتات في ملف بالكامل؟",
+      "options": [
+        "بـ `os.WriteFile(\"/tmp/dat1\", d1, 0644)`",
+        "بـ `os.Create` وحدها",
+        "بـ `bufio.NewWriter` وحدها",
+        "بـ `os.ReadFile`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«للبدء، إليك كيفية كتابة سلسلة بايتات (أو نص) في ملف بالكامل» ثم `os.WriteFile`."
+    },
+    {
+      "id": "wf-sync",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما فائدة `f.Sync()`؟",
+      "options": [
+        "التأكد من كتابة البيانات فعلياً على القرص",
+        "إغلاق الملف",
+        "حذف الملف",
+        "تحويل البيانات إلى نص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم Sync للتأكد من كتابة البيانات فعلياً على القرص»."
+    },
+    {
+      "id": "wf-flush",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا نحتاج `w.Flush()` مع الكاتب المؤقت؟",
+      "options": [
+        "لضمان إرسال جميع العمليات المؤقتة إلى الكاتب الأساسي",
+        "لإغلاق الملف",
+        "لتفريغ الملف من البيانات",
+        "لبدء الكتابة من جديد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفر bufio كتابة مؤقتة (buffered writer)... استخدم Flush لضمان إرسال جميع العمليات المؤقتة إلى الكاتب الأساسي»."
+    }
+  ]
+}

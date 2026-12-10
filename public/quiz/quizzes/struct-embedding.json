@@ -1,0 +1,55 @@
+{
+  "id": "struct-embedding",
+  "title": "تضمين الهياكل (Struct Embedding)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "emb-syntax",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يظهر التضمين في تعريف الهيكل؟",
+      "options": [
+        "كحقل بدون اسم، مثل `base` داخل `container`",
+        "بحقل باسم `embed`",
+        "بوسم `embed:\"true\"`",
+        "بوراثة صريحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هيكل container يضمن base. التضمين يبدو كحقل بدون اسم»."
+    },
+    {
+      "id": "emb-access",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تصل إلى حقل `num` من `co`؟",
+      "options": [
+        "بـ `co.num` مباشرة أو بالمسار الكامل `co.base.num`",
+        "فقط بـ `co.base.num`",
+        "بـ `co.Base.Num`",
+        "لا يمكن الوصول إليه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا الوصول إلى حقول base مباشرة على co مثلاً co.num... بدلاً من ذلك، يمكننا كتابة المسار الكامل باستخدام اسم النوع المضمن»."
+    },
+    {
+      "id": "emb-iface",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يجعل التضمين `container` يطبق واجهة `describer`؟",
+      "options": [
+        "لأن `container` يضمن `base` فتصبح دوال `base` التابعة دوالاً له أيضاً",
+        "بكتابة `implements`",
+        "بتعريف `describe` مرة أخرى",
+        "لا يطبّقها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بما أن container يضمن base فإن دوال base التابعة تصبح أيضاً دوالاً تابعة لـ container... هنا نرى أن container يطبق الآن واجهة describer لأنه يضمن base»."
+    }
+  ]
+}

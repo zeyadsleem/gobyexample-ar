@@ -1,0 +1,55 @@
+{
+  "id": "defer",
+  "title": "التأجيل (Defer)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "defer-when",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "متى تُنفَّذ الدالة المؤجلة بـ `defer` في هذا المثال؟",
+      "options": [
+        "في نهاية الدالة المحيطة (`main`)، بعد انتهاء `writeFile`",
+        "فوراً بعد السطر الذي كُتب فيه `defer`",
+        "قبل استدعاء `createFile`",
+        "عند أول خطأ يحدث"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مباشرة بعد الحصول على كائن الملف باستخدام createFile نقوم بتأجيل إغلاق ذلك الملف باستخدام closeFile. سيتم تنفيذ ذلك في نهاية الدالة المحيطة (main)، بعد انتهاء writeFile»."
+    },
+    {
+      "id": "defer-err",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تفعل `closeFile` إذا فشل `f.Close()`؟",
+      "options": [
+        "تستدعي `panic` بالخطأ، لأن التحقق من الأخطاء مهم حتى في دالة مؤجلة",
+        "تتجاهل الخطأ",
+        "تعيد الخطأ إلى `main`",
+        "تعيد فتح الملف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«من المهم التحقق من الأخطاء عند إغلاق الملف، حتى في دالة مؤجلة»، ثم `if err != nil { panic(err) }`."
+    },
+    {
+      "id": "defer-analogy",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي شيء يُقارن `defer` في اللغات الأخرى كما يذكر المثال؟",
+      "options": [
+        "بـ `ensure` و`finally`",
+        "بـ `try/catch`",
+        "بـ `async/await`",
+        "بـ `switch`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«غالباً ما يُستخدم defer حيث يتم استخدام ensure و finally في لغات أخرى»."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "url-parsing",
+  "title": "تحليل روابط URL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "url-scheme",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نحصل على البروتوكول من رابط محلل؟",
+      "options": [
+        "من `u.Scheme`",
+        "من `u.Host`",
+        "من `u.Path`",
+        "من `u.RawQuery`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الوصول إلى البروتوكول سهل جداً» ثم `fmt.Println(u.Scheme)`."
+    },
+    {
+      "id": "url-host",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نفصل اسم المضيف عن المنفذ؟",
+      "options": [
+        "بـ `net.SplitHostPort(u.Host)`",
+        "بـ `u.Port()` و`u.Hostname()` فقط",
+        "بـ `url.ParseQuery`",
+        "بـ `u.User`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ Host يحتوي على كل من اسم المضيف والمنفذ إذا كان موجوداً. استخدم SplitHostPort لاستخراجهم»."
+    },
+    {
+      "id": "url-query",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نوع الخريطة الناتجة عن `url.ParseQuery`؟",
+      "options": [
+        "من النصوص إلى شرائح من النصوص",
+        "من النصوص إلى أعداد",
+        "من النصوص إلى نصوص",
+        "شريحة من النصوص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك أيضاً تحليل معاملات البحث إلى خريطة (map). الخرائط الناتجة تكون من النصوص إلى شرائح من النصوص»."
+    }
+  ]
+}

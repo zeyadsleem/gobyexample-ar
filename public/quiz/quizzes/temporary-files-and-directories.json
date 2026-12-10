@@ -1,0 +1,55 @@
+{
+  "id": "temporary-files-and-directories",
+  "title": "الملفات والمجلدات المؤقتة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tmp-create",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما معامل `os.CreateTemp(\"\", \"sample\")` الأول؟",
+      "options": [
+        "المجلد، والمجلد الفارغ يعني استخدام المجلد المؤقت الافتراضي للنظام",
+        "اسم الملف",
+        "نوع الملف",
+        "وضع الفتح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أسهل طريقة لإنشاء ملف مؤقت هي باستخدام os.CreateTemp. ستقوم بإنشاء ملف وتفتحه للقراءة والكتابة. المعامل الأول هو المجلد (الفارغ يعني استخدام المجلد المؤقت الافتراضي للنظام)»."
+    },
+    {
+      "id": "tmp-dir",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تنشئ مجلداً مؤقتاً كاملاً؟",
+      "options": [
+        "بـ `os.MkdirTemp`",
+        "بـ `os.CreateTemp`",
+        "بـ `os.Mkdir` فقط",
+        "بـ `filepath.Join`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنا بحاجة لإنشاء العديد من الملفات المؤقتة، فقد نفضل إنشاء مجلد مؤقت كامل» ثم `os.MkdirTemp(\"\", \"sampledir\")`."
+    },
+    {
+      "id": "tmp-cleanup",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تحذف الملف أو المجلد المؤقت؟",
+      "options": [
+        "بـ `defer os.Remove` للملف و`defer os.RemoveAll` للمجلد",
+        "بتركه للنظام دائماً",
+        "بـ `os.Exit`",
+        "بـ `f.Close`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احذف الملف عند الانتهاء» ثم `defer os.Remove(f.Name())`، و«defer os.RemoveAll(dname)` للمجلد."
+    }
+  ]
+}

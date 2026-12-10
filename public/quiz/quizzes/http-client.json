@@ -1,0 +1,39 @@
+{
+  "id": "http-client",
+  "title": "عميل HTTP",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hc-get",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تفعل `http.Get`؟",
+      "options": [
+        "وسيلة مريحة لإنشاء كائن `http.Client` واستدعاء دالة `Get` عليه",
+        "تفتح خادماً على المنفذ 80",
+        "تقرأ ملفاً من القرص",
+        "تسجل معالجاً في الموجه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إرسال طلب HTTP GET إلى خادم. http.Get هي وسيلة مريحة لإنشاء كائن http.Client واستدعاء دالة Get عليه»."
+    },
+    {
+      "id": "hc-status",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يُطبع في `fmt.Println(\"Response status:\", resp.Status)`؟",
+      "options": [
+        "حالة رد خادم الـ HTTP مثل `200 OK`",
+        "طول الجسم",
+        "اسم النطاق",
+        "عدد الترويسات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اطبع حالة رد خادم الـ HTTP»، ومخرج المثال يظهر `Response status: 200 OK`."
+    }
+  ]
+}

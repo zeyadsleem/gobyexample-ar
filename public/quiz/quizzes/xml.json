@@ -1,0 +1,55 @@
+{
+  "id": "xml",
+  "title": "بيانات XML",
+  "version": 1,
+  "questions": [
+    {
+      "id": "xml-name",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما وظيفة حقل `XMLName` في الهيكل؟",
+      "options": [
+        "يحدد اسم عنصر XML الذي يمثل هذا الهيكل",
+        "يعيّن رقم الهيكل",
+        "يحدد نوع البيانات",
+        "يحذف العنصر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اسم الحقل XMLName يحدد اسم عنصر XML الذي يمثل هذا الهيكل»."
+    },
+    {
+      "id": "xml-attr",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعني الوسم `xml:\"id,attr\"`؟",
+      "options": [
+        "أن حقل `Id` سمة (attribute) XML وليس عنصراً متداخلاً",
+        "أن الحقل متجاهَل",
+        "أن الحقل نص",
+        "أن الحقل مطلوب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«id,attr يعني أن حقل Id هو سمة (attribute) XML وليس عنصراً متداخلاً»."
+    },
+    {
+      "id": "xml-nesting",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعني الوسم `xml:\"parent>child>plant\"`؟",
+      "options": [
+        "أنه يخبر المشفر بتداخل جميع الـ `plant`s تحت `<parent><child>`",
+        "أنه يختار العنصر الأول فقط",
+        "أنه يعيد تسمية الحقل",
+        "أنه يمنع التداخل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وسم الحقل parent>child>plant يخبر المشفر بتداخل جميع الـ plants تحت <parent><child>...»."
+    }
+  ]
+}

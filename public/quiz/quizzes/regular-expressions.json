@@ -1,0 +1,55 @@
+{
+  "id": "regular-expressions",
+  "title": "التعبيرات النمطية (Regular Expressions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "re-match",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما أبسط دالة لاختبار مطابقة نمط نصي؟",
+      "options": [
+        "`regexp.MatchString`",
+        "`regexp.Compile`",
+        "`r.FindString`",
+        "`r.ReplaceAllString`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا يختبر ما إذا كان النمط يطابق النص» ثم `regexp.MatchString(\"p([a-z]+)ch\", \"peach\")`."
+    },
+    {
+      "id": "re-compile",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا نستخدم `Compile`؟",
+      "options": [
+        "للحصول على هيكل `Regexp` محسن لمهام التعبيرات النمطية الأخرى",
+        "لأن `MatchString` لا تعمل بدونه",
+        "لتحويل النمط إلى نص",
+        "لحذف النمط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أعلاه استخدمنا نمطاً نصياً مباشرة، ولكن لمهام التعبيرات النمطية الأخرى ستحتاج إلى Compile هيكل Regexp محسن»."
+    },
+    {
+      "id": "re-must",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا يُستخدم `MustCompile` مع المتغيرات العالمية؟",
+      "options": [
+        "لأنه يذعر بدلاً من إرجاع خطأ، مما يجعله أكثر أماناً للاستخدام مع المتغيرات العالمية",
+        "لأنه أسرع في التنفيذ",
+        "لأنه يعيد نصاً",
+        "لأنه يتجاهل الأخطاء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند إنشاء متغيرات عالمية مع التعبيرات النمطية، يمكنك استخدام متغير MustCompile من Compile. MustCompile يذعر (panics) بدلاً من إرجاع خطأ، مما يجعله أكثر أماناً للاستخدام مع المتغيرات العالمية»."
+    }
+  ]
+}

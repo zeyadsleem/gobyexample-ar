@@ -1,0 +1,39 @@
+{
+  "id": "multiple-return-values",
+  "title": "إرجاع قيم متعددة (Multiple Return Values)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mrv-sig",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعني `(int, int)` في توقيع `func vals() (int, int)`؟",
+      "options": [
+        "أن الدالة تعيد عددين صحيحين",
+        "أن الدالة تأخذ عددين صحيحين",
+        "أن الدالة تعيد قيمة واحدة من نوعين",
+        "أن الدالة عامة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـ (int, int) في توقيع هذه الدالة يوضح أنها تعيد عددين صحيحين»."
+    },
+    {
+      "id": "mrv-blank",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تتجاهل إحدى القيم المرتجعة؟",
+      "options": [
+        "باستخدام المعرف الفارغ `_`",
+        "بحذف الدالة",
+        "باستخدام `nil`",
+        "لا يمكن تجاهلها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت تريد فقط جزءاً من القيم المرتجعة، استخدم المعرف الفارغ _» كما في `_, c := vals()`."
+    }
+  ]
+}

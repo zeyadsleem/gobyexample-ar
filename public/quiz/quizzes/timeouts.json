@@ -1,0 +1,55 @@
+{
+  "id": "timeouts",
+  "title": "مهلات الوقت (Timeouts)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "to-select",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُنفَّذ مهلة الوقت في Go؟",
+      "options": [
+        "بـ `select` بين استقبال النتيجة و`time.After`",
+        "بـ `time.Sleep` فقط",
+        "بـ `context` حصراً",
+        "بـ `WaitGroup`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تنفيذ المهلات في Go سهل وأنيق بفضل القنوات و select»، و«هنا select يطبق مهلة الوقت. res := <-c1 ينتظر النتيجة و<-time.After ينتظر قيمة ترسل بعد مهلة ثانية واحدة»."
+    },
+    {
+      "id": "to-buffered",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا جُعلت القناة `c1` مؤقتة بسعة 1؟",
+      "options": [
+        "لأن الإرسال في الـ goroutine غير معيق، وهذا نمط شائع لمنع تسرب الـ goroutine إن لم تُقرأ القناة أبداً",
+        "لأن القنوات غير المؤقتة لا تعمل مع `select`",
+        "لأن `time.After` يحتاج قناة مؤقتة",
+        "لتسريع النوم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاحظ أن القناة مؤقتة، لذا فإن الإرسال في الـ goroutine غير معيق. هذا نمط شائع لمنع تسرب الـ goroutine في حالة عدم قراءة القناة أبداً»."
+    },
+    {
+      "id": "to-out",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما مخرجات المثال؟",
+      "options": [
+        "`timeout 1` ثم `result 2`",
+        "`result 1` ثم `result 2`",
+        "`timeout 1` ثم `timeout 2`",
+        "`result 2` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخرج المثال يظهر `timeout 1` (لأن العملية استغرقت ثانيتين والمهلة ثانية) ثم `result 2` (لأن المهلة ثلاث ثوانٍ)."
+    }
+  ]
+}

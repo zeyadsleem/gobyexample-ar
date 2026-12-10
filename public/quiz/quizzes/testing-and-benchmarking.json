@@ -1,0 +1,55 @@
+{
+  "id": "testing-and-benchmarking",
+  "title": "الاختبارات والمقاييس",
+  "version": 1,
+  "questions": [
+    {
+      "id": "test-name",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي كلمة تبدأ دالة الاختبار؟",
+      "options": [
+        "`Test` وتأخذ `*testing.T`",
+        "`Benchmark` وتأخذ `*testing.B`",
+        "`Check`",
+        "`Verify`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتم كتابة الاختبار بإنشاء دالة تبدأ بكلمة Test» ثم `func TestIntMinBasic(t *testing.T)`."
+    },
+    {
+      "id": "test-errorf",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الفرق بين `t.Errorf` و`t.Fatalf` كما يذكر المثال؟",
+      "options": [
+        "`t.Errorf` تبلغ عن فشل الاختبار ولكنها تستمر في التنفيذ",
+        "`t.Errorf` توقف الاختبار فوراً",
+        "لا فرق بينهما",
+        "`t.Errorf` تطبع فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«t.Errorf تبلغ عن فشل الاختبار ولكنها تستمر في التنفيذ»."
+    },
+    {
+      "id": "test-bench",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تشغّل مقاييس الأداء؟",
+      "options": [
+        "بـ `go test -bench=.`",
+        "بـ `go test -v` وحدها",
+        "بـ `go build`",
+        "بـ `go run`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لتشغيل الاختبارات: go test -v. لتشغيل مقاييس الأداء: go test -bench=.»، ودالة المقياس تبدأ بـ `Benchmark` وتستخدم `testing.B` وتُنفَّذ `b.N` مرة."
+    }
+  ]
+}

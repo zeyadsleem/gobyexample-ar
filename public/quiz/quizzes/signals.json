@@ -1,0 +1,39 @@
+{
+  "id": "signals",
+  "title": "الإشارات (Signals)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sig-notify",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تفعل `signal.Notify`؟",
+      "options": [
+        "تسجل القناة المعطاة لاستلام إخطارات بالإشارات المحددة",
+        "ترسل إشارة إلى عملية أخرى",
+        "توقف البرنامج",
+        "تقرأ إشارات من القرص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«signal.Notify تسجل القناة المعطاة لاستلام إخطارات بالإشارات المحددة»."
+    },
+    {
+      "id": "sig-which",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي إشارة ترسلها `Ctrl+C`؟",
+      "options": [
+        "`SIGINT`",
+        "`SIGTERM`",
+        "`SIGKILL`",
+        "`SIGHUP`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«باستخدام Ctrl+C (التي ترسل SIGINT) يمكننا إرسال إشارة للبرنامج ليخرج»، بينما `SIGTERM` ذُكرت كمثال آخر للإغلاق اللبق."
+    }
+  ]
+}

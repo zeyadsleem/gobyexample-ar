@@ -1,0 +1,55 @@
+{
+  "id": "structs",
+  "title": "الهياكل (Structs)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "structs-amp",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعني بادئة `&` في `&person{name: \"Ann\", age: 40}`؟",
+      "options": [
+        "أنها تنتج مؤشراً للهيكل",
+        "أنها تنسخ الهيكل",
+        "أنها تحوّل الهيكل إلى نص",
+        "أنها تحذف الحقول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بادئة & تنتج مؤشراً للهيكل»."
+    },
+    {
+      "id": "structs-missing",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تكون قيمة الحقل المحذوف عند التهيئة مثل `person{name: \"Fred\"}`؟",
+      "options": [
+        "القيمة الصفرية لنوعه، أي `0` للعمر",
+        "`nil`",
+        "خطأً في التصريف",
+        "آخر قيمة استُخدمت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الحقول المحذوفة ستكون ذات قيم صفرية»، ومخرج المثال يظهر `{Fred 0}`."
+    },
+    {
+      "id": "structs-anon",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أين تُستخدم الهياكل المجهولة (anonymous struct) بشكل شائع؟",
+      "options": [
+        "في الاختبارات المدفوعة بالجدول (table-driven tests)",
+        "في تعريف الواجهات",
+        "في قراءة الملفات",
+        "في إدارة الـ goroutines"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كان نوع الهيكل يستخدم فقط لقيمة واحدة، فلا داعي لتسميته... تُستخدم هذه التقنية بشكل شائع في الاختبارات المدفوعة بالجدول (table-driven tests)»."
+    }
+  ]
+}

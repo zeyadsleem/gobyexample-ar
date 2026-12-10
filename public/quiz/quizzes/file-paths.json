@@ -1,0 +1,55 @@
+{
+  "id": "file-paths",
+  "title": "مسارات الملفات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fp-join",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا نستخدم `filepath.Join` بدل دمج النصوص يدوياً؟",
+      "options": [
+        "لأنها تضيف الفواصل اللازمة وتنظّف المسار بطريقة تعمل عبر أنظمة التشغيل",
+        "لأنها تتحقق من وجود الملف",
+        "لأنها تحوّل المسار إلى مطلق",
+        "لأنها تنشئ المجلدات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجب استخدام Join لتركيب المسارات بطريقة محمولة. تقوم الدالة بإضافة الفواصل اللازمة وتنظيف المسار»، و«استخدم Join دائماً بدلاً من دمج النصوص يدوياً»."
+    },
+    {
+      "id": "fp-ext",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد `filepath.Ext(\"config.json\")`؟",
+      "options": [
+        "`.json` بما في ذلك النقطة",
+        "`json` بدون نقطة",
+        "`config`",
+        "المسار كاملاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Ext تعيد الامتداد (بما في ذلك النقطة)»، ومخرج المثال يظهر `.json`."
+    },
+    {
+      "id": "fp-rel",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا تعيد `filepath.Rel(\"a/b\", \"a/c/t/file\")`؟",
+      "options": [
+        "`../c/t/file`",
+        "`a/c/t/file`",
+        "`t/file`",
+        "خطأً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Rel تجد مساراً نسبياً بين هدف وقاعدة (base)»، ومخرج المثال يظهر `../c/t/file`."
+    }
+  ]
+}

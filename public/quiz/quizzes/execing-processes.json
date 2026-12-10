@@ -1,0 +1,55 @@
+{
+  "id": "execing-processes",
+  "title": "استبدال العملية (Exec'ing Processes)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "exec-lookpath",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا استُخدمت `exec.LookPath`؟",
+      "options": [
+        "لأن Go تتطلب مساراً مطلقاً للبرنامج المطلوب تنفيذه",
+        "لتحويل اسم البرنامج إلى نص",
+        "لبدء العملية في الخلفية",
+        "لقراءة متغيرات البيئة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتطلب Go مساراً مطلقاً للبرنامج الذي نريد تنفيذه، لذا سنستخدم exec.LookPath للعثور عليه (عادةً /bin/ls)»."
+    },
+    {
+      "id": "exec-args",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يجب أن يكون المعامل الأول في شريحة `args` لـ `Exec`؟",
+      "options": [
+        "اسم البرنامج نفسه",
+        "مسار ملف التكوين",
+        "متغير بيئة",
+        "العلم الأول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتطلب Exec المعاملات في شكل شريحة (slice). لاحظ أن المعامل الأول يجب أن يكون اسم البرنامج نفسه»."
+    },
+    {
+      "id": "exec-after",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يحدث لبرنامج Go إذا نجح `syscall.Exec`؟",
+      "options": [
+        "ينتهي تنفيذه هناك ويُستبدل بعملية `/bin/ls`",
+        "يكمل تنفيذه بعد `ls`",
+        "يعيد قيمة نجاح إلى `main`",
+        "يبدأ goroutine جديدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا نجح هذا الاستدعاء، فإن تنفيذ برنامجنا سينتهي هنا وسيتم استبداله بعملية /bin/ls»."
+    }
+  ]
+}

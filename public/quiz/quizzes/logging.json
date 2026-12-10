@@ -1,0 +1,55 @@
+{
+  "id": "logging",
+  "title": "التسجيل (Logging)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "log-pkgs",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي حزمتين مدمجتين للتسجيل يذكرهما المثال؟",
+      "options": [
+        "`log` للتسجيل البسيط و`log/slog` للتسجيل المهيكل",
+        "`log` و`fmt`",
+        "`slog` و`errors`",
+        "`log` و`os`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حزمة log مخصصة للتسجيل البسيط، وحزمة log/slog للتسجيل المهيكل (structured logging)»."
+    },
+    {
+      "id": "log-custom",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف ننشئ مسجلاً مخصصاً يكتب في مخزن آخر؟",
+      "options": [
+        "بـ `log.New(&buf, \"my: \", log.LstdFlags)`",
+        "بـ `log.SetFlags` فقط",
+        "بـ `slog.NewJSONHandler` فقط",
+        "بـ `fmt.Print`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يدعم إنشاء مسجلات مخصصة وإرسالها لمخرجات مختلفة» ثم `mylog := log.New(&buf, \"my: \", log.LstdFlags)`."
+    },
+    {
+      "id": "log-json",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف نحصل على تسجيل بصيغة JSON مع `slog`؟",
+      "options": [
+        "بـ `slog.NewJSONHandler(os.Stdout, nil)` ثم `slog.New`",
+        "بـ `log.SetFlags(log.LstdFlags)`",
+        "بـ `json.Marshal` على كل رسالة",
+        "لا يمكن ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«للتسجيل بصيغة JSON» ثم `jsonHandler := slog.NewJSONHandler(os.Stdout, nil)` و`jsonLogger := slog.New(jsonHandler)`."
+    }
+  ]
+}

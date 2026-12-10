@@ -1,0 +1,55 @@
+{
+  "id": "string-functions",
+  "title": "دوال النصوص (String Functions)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "strfns-first",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا نمرر النص كمعامل أول لدوال حزمة `strings`؟",
+      "options": [
+        "لأنها دوال من الحزمة وليست دوال تابعة للكائن النصي نفسه",
+        "لأن النصوص في Go مؤشرات",
+        "لأن الدوال عامة",
+        "لأن `strings` تحتاج سياقاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بما أن هذه دوال من الحزمة، وليست دوال تابعة للكائن النصي نفسه، فنحن بحاجة لتمرير النص المعني كمعامل أول للدالة»."
+    },
+    {
+      "id": "strfns-replace",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الفرق بين `s.Replace(\"foo\", \"o\", \"0\", -1)` و`... , 1)`؟",
+      "options": [
+        "الأول يستبدل كل التكرارات (`f00`) والثاني أول تكرار فقط (`f0o`)",
+        "لا فرق بينهما",
+        "الأول يحذف الحروف",
+        "الثاني يعيد خطأً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخرج المثال يظهر `Replace: f00` مع `-1` و`Replace: f0o` مع `1`، أي عدد التكرارات المستبدلة."
+    },
+    {
+      "id": "strfns-join",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما ناتج `s.Join([]string{\"a\", \"b\"}, \"-\")`؟",
+      "options": [
+        "`a-b`",
+        "`ab`",
+        "`[a b]`",
+        "`a - b`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مخرج المثال يظهر `Join: a-b`، إذ يصل عناصر الشريحة بالفاصل المعطى."
+    }
+  ]
+}

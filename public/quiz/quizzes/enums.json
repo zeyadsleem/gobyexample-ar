@@ -1,0 +1,55 @@
+{
+  "id": "enums",
+  "title": "الأنواع المعددة (Enums)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "enum-type",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يُعرَّف النوع المعدد `ServerState`؟",
+      "options": [
+        "كنوع له نوع أساسي `int` مع ثوابت للقيم الممكنة",
+        "ككلمة محجوزة `enum` في Go",
+        "كخريطة نصوص",
+        "كواجهة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تمتلك Go نوع enum كخاصية لغوية منفصلة، ولكن من السهل تطبيقها باستخدام اصطلاحات اللغة الحالية»، و«النوع المعدد ServerState الخاص بنا له نوع أساسي هو int»."
+    },
+    {
+      "id": "enum-iota",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما وظيفة `iota` هنا؟",
+      "options": [
+        "تولّد قيم ثوابت متتالية تلقائياً (0، 1، 2...)",
+        "تحوّل النوع إلى نص",
+        "تطبع القيمة",
+        "تعيد أول قيمة ممكنة فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الكلمة المحجوزة الخاصة iota تولد قيم ثوابت متتالية تلقائياً؛ في هذه الحالة 0، 1، 2 وهكذا»."
+    },
+    {
+      "id": "enum-stringer",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف تُطبع قيم `ServerState` كنصوص مقروءة؟",
+      "options": [
+        "بتطبيق واجهة `fmt.Stringer` عبر دالة `String()`",
+        "بـ `fmt.Sprintf` فقط",
+        "بإضافة حقول نصية إلى النوع",
+        "لا يمكن طباعتها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«من خلال تطبيق واجهة fmt.Stringer يمكن طباعة قيم ServerState أو تحويلها إلى نصوص»."
+    }
+  ]
+}
