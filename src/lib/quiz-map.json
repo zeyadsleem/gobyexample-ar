@@ -1,0 +1,9 @@
+{
+  "host": ".example-grid",
+  "quizzes": {
+    "/arrays/": "quizzes/arrays.json",
+    "/closures/": "quizzes/closures.json",
+    "/channels/": "quizzes/channels.json"
+  },
+  "theme": "dark"
+}
